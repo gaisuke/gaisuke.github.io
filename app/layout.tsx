@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Akhmad Dani Munif — Software Engineer",
-  description: "Backend-focused software engineer with 5 years of experience building scalable backend systems and full-stack applications. AI-native engineer based in Jakarta, Indonesia.",
+  title: "Akhmad Dani Munif — Principal Engineer",
+  description: "Principal Engineer with ~5 years of experience across fintech, trading infrastructure, and technology products. Specialized in Go microservices, transaction workflows, and AI-native software engineering.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -1,107 +1,164 @@
 export const profile = {
   name: "Akhmad Dani Munif",
-  title: "Software Engineer",
+  title: "Principal Engineer",
   summary:
-    "Software Engineer with 5 years of professional experience building scalable backend systems and full-stack applications, primarily with Go, PostgreSQL, MySQL, Redis, Kafka, RabbitMQ, and React/Next.js. Experienced in fintech, aquaculture technology, and enterprise software environments. AI-native engineer who actively incorporates AI into day-to-day software engineering workflows, including implementation, debugging, code review, documentation, technical exploration, and development productivity. Familiar with AI application engineering concepts including LLM routing, guardrails, circuit breakers, model selection, and balancing model capability, latency, reliability, and cost.",
-  location: "Jakarta, ID",
+    "Principal Engineer with ~5 years of software engineering experience across fintech, trading infrastructure, and technology products. Specialized in Go microservices, transaction workflows, databases, messaging, and engineering quality. Recently expanded from hands-on backend delivery to cross-service technical reviews, standards compliance, reliability, and architectural consistency. AI-native practitioner who uses AI-assisted engineering critically for implementation, codebase analysis, debugging, and review.",
+  location: "Jakarta, Indonesia",
   phone: "+62 85172220597",
   email: "danimu.inbox@gmail.com",
   github: "github.com/gaisuke",
   wakatime: "wakatime.com/@gaisuke",
   medium: "medium.com/@danimunf",
+  resumeUrl: "/Akhmad-Dani-Munif-Resume.pdf",
 };
 
-export const experiences = [
+export type Experience = {
+  company: string;
+  industry: string;
+  location: string;
+  title: string;
+  type: string;
+  period: string;
+  summary: string;
+  bullets: string[];
+  stack: string[];
+  links?: { label: string; url: string }[];
+};
+
+export const experiences: Experience[] = [
   {
     company: "Bank Rakyat Indonesia",
     industry: "State-Owned Bank",
-    location: "Jakarta, ID",
-    title: "Software Engineer",
+    location: "Jakarta, Indonesia",
+    title: "Principal Engineer",
     type: "Contract",
-    period: "Jun 2025 – Present",
+    period: "Aug 2026 – Present",
     summary:
-      "Contribute to the backend development of Qita by BRI, BRI's flagship mobile banking application, within the Investment Squad. Design and maintain scalable microservices supporting investment products while contributing to engineering coordination and development quality.",
+      "Conduct technical audits and cross-service reviews of investment-domain microservices to improve reliability, standards compliance, and architectural consistency.",
     bullets: [
-      "Design, develop, and maintain Go-based microservices supporting investment features and transaction flows in a high-scale banking environment.",
-      "Build and enhance backend services with a focus on reliability, performance, maintainability, and secure transaction processing.",
-      "Incorporate AI extensively into day-to-day engineering workflows for code exploration, implementation, debugging, refactoring, documentation, and technical problem solving.",
-      "Use AI-assisted development as an engineering productivity layer while validating generated solutions against existing architecture, business rules, coding standards, and production constraints.",
-      "Apply AI-assisted code review and analysis to identify potential issues, improve implementation quality, and accelerate investigation across unfamiliar codebases.",
-      "Develop an understanding of AI application patterns including guardrails, circuit breakers, model routing, and selecting higher-capability versus lower-cost models based on task requirements.",
-      "Collaborate with product managers, QA engineers, designers, and other engineers to translate business requirements into reliable technical implementations.",
-      "Participate in planning, implementation reviews, and technical discussions to maintain delivery consistency and engineering quality.",
+      "Conduct technical audits of investment-domain microservices, reviewing implementation against engineering standards and identifying gaps in reliability, configuration, and maintainability.",
+      "Review Go service architecture and runtime practices, including Redis, database and HTTP connection pooling, timeout controls, resource management, and integration patterns.",
+      "Provide technical review findings and actionable recommendations to improve consistency and production readiness across services.",
+      "Use AI-assisted codebase exploration and analysis to accelerate reviews while independently validating findings against source code and engineering guidelines.",
     ],
-    stack: ["Go", "MySQL", "Redis", "Kafka", "RabbitMQ", "REST", "OpenShift"],
+    stack: [],
+  },
+  {
+    company: "Bank Rakyat Indonesia",
+    industry: "State-Owned Bank",
+    location: "Jakarta, Indonesia",
+    title: "Backend / Software Engineer",
+    type: "Contract",
+    period: "Jun 2025 – Aug 2026",
+    summary:
+      "Developed Go-based microservices for BRImo investment products, including time deposits and customer securities-funding account (RDN) workflows.",
+    bullets: [
+      "Developed Go-based microservices for BRImo investment products, including time deposits and customer securities-funding account (RDN) workflows.",
+      "Implemented and enhanced deposit opening, renewal, closing, overbooking, payments, investment dashboards, and RDN top-up/withdrawal flows.",
+      "Integrated services with enterprise service bus (ESB/MSR), REST APIs, Kafka notifications, Redis, and relational databases; troubleshooted distributed transaction and integration issues.",
+      "Collaborated with mobile engineers, QA, product managers, and backend peers through implementation, pull-request review, testing, and delivery.",
+    ],
+    stack: ["Go", "MySQL", "PostgreSQL", "Redis", "Kafka", "RabbitMQ", "REST", "ESB/MSR", "OpenShift", "GitLab CI/CD", "Dynatrace"],
+  },
+  {
+    company: "Rakamin",
+    industry: "EdTech",
+    location: "Jakarta, Indonesia (Remote)",
+    title: "Learning Mentor & Assistant Tutor — Programming/Software Development",
+    type: "Freelance",
+    period: "Aug 2023 – Jun 2025",
+    summary:
+      "Mentored 50+ students across Indonesia in software development and industry best practices, acting as a class advisor while teaching backend and frontend technologies.",
+    bullets: [
+      "Mentored 50+ students across Indonesia in software development and industry best practices.",
+      "Acted as class advisor, supporting grading, attendance tracking, and project guidance across multiple cohorts.",
+      "Taught backend and frontend technologies, guiding students through hands-on projects and code reviews.",
+    ],
+    stack: [
+      "Java", "Node.js", "Express", "Spring Boot", "PostgreSQL", "MySQL", "React.js", "Next.js", "HTML", "CSS", "Tailwind", "Docker", "Nginx",
+    ],
+    links: [
+      {
+        label: "Watch a sample lecture",
+        url: "https://drive.google.com/file/d/1JrpYzyknJBEonEAuklmLFTXO3viUT0_h/view?usp=sharing",
+      },
+    ],
   },
   {
     company: "Moonlay Technologies",
-    industry: "Information Technology",
-    location: "Jakarta, ID",
+    industry: "Centralized Trading Platform",
+    location: "Jakarta, Indonesia",
     title: "Software Engineer",
     type: "Contract",
     period: "Dec 2024 – Mar 2025",
     summary:
-      "Developed and maintained scalable microservices in Go for an integrated trading platform, while contributing to responsive and type-safe frontend features using React and TypeScript.",
+      "Built Go backend services for securities lending and borrowing workflows on an enterprise trading platform.",
     bullets: [
-      "Developed backend services in Go for trading and securities-related workflows.",
-      "Built responsive frontend features using React and TypeScript with Shadcn/UI.",
-      "Collaborated with cross-functional teams to translate business requirements into reliable software implementations.",
-      "Contributed to maintaining code quality and consistency across backend and frontend components.",
+      "Built Go backend services for securities lending and borrowing workflows on an enterprise trading platform.",
+      "Delivered frontend features with React and TypeScript; collaborated on secure, maintainable services and interfaces.",
     ],
-    stack: ["Go", "PostgreSQL", "React", "TypeScript", "Shadcn/UI", "Keycloak", "OKD"],
+    stack: ["Go", "PostgreSQL", "React", "TypeScript", "Shadcn/UI", "Keycloak", "Docker", "OKD"],
   },
   {
     company: "eFishery",
     industry: "Aquaculture Tech",
-    location: "Bandung, ID (Remote)",
+    location: "Bandung, Indonesia (Remote)",
     title: "Software Engineer",
     type: "Full Time",
     period: "Jun 2022 – Oct 2024",
     summary:
-      "Worked across backend and frontend development to build internal applications and scalable services supporting marketing, promotion, and referral initiatives.",
+      "Led backend and frontend development for internal dashboards, promotional campaign tooling, and referral/reward systems.",
     bullets: [
-      "Led development of an internal promotion dashboard supporting bulk creation and management of nationwide promotions.",
-      "Built backend services for CSV-based bulk processing, including concurrent/chunked processing and fail-over reporting to improve operational efficiency.",
-      "Developed referral tracking and user onboarding workflows across backend services and frontend applications.",
-      "Implemented backend integration between referral activities and promotion issuance using Go and RabbitMQ.",
-      "Built responsive internal applications using React, Next.js, TypeScript, and Refine.",
-      "Collaborated with product and engineering teams to translate operational requirements into maintainable software solutions.",
+      "Led development of an internal dashboard and CSV bulk-processing services for nationwide promotional campaign creation, including chunked/concurrent processing and failed-row reporting.",
+      "Delivered referral onboarding, tracking and promotional reward integration using Go and asynchronous RabbitMQ messaging.",
+      "Built internal web applications and API integrations across Go, React, Next.js, and TypeScript.",
     ],
-    stack: [
-      "Go", "PostgreSQL", "Redis", "RabbitMQ", "React", "Next.js", "TypeScript", "Refine", "Vite", "TailwindCSS", "Docker", "AWS/GCP",
-    ],
+    stack: ["Go", "PostgreSQL", "Redis", "RabbitMQ", "React", "Next.js", "TypeScript", "Docker"],
   },
   {
     company: "Sunartha Putra Mandiri",
     industry: "IT Consultant",
-    location: "Jakarta, ID (Remote)",
+    location: "Remote",
     title: "Frontend Web Developer",
     type: "Freelance",
     period: "Oct 2021 – Jun 2022",
-    summary: "Developed and maintained frontend features for a custom enterprise ERP application.",
-    bullets: [
-      "Developed and maintained frontend features for a custom enterprise ERP application.",
-      "Translated system analyst requirements into reusable and responsive React components.",
-      "Integrated backend APIs and data sources into enterprise application workflows.",
-      "Optimized interfaces for responsive behavior across desktop and mobile devices.",
-    ],
-    stack: ["ReactJS", "TypeScript", "Material UI", "Webpack", "TailwindCSS", "Swagger"],
+    summary: "Developed responsive React/TypeScript features and backend API integrations for an enterprise ERP application.",
+    bullets: [],
+    stack: [],
   },
   {
     company: "MatchKerja",
     industry: "All-in-One Career Services",
-    location: "Jakarta, ID (Remote)",
+    location: "Remote",
     title: "Frontend Web Developer",
     type: "Freelance",
     period: "Feb 2021 – Aug 2021",
-    summary: "Re-engineered a legacy template-based interface into a customized React application.",
-    bullets: [
-      "Re-engineered a legacy template-based interface into a customized React application.",
-      "Developed reusable React components based on evolving business requirements.",
-      "Integrated backend APIs and data streams with frontend workflows.",
-      "Collaborated with cross-functional teams to transform operational requirements into functional software.",
-    ],
-    stack: ["ReactJS", "Material UI", "Laravel", "Blade", "Alpine.js", "TailwindCSS", "Livewire", "MySQL"],
+    summary: "Rebuilt legacy UI into reusable React components and integrated application APIs.",
+    bullets: [],
+    stack: [],
+  },
+];
+
+export const skills = [
+  {
+    category: "Backend & Architecture",
+    items: ["Go", "REST APIs", "Microservices", "Event-Driven Systems", "Reliability Reviews", "Connection Pooling", "SQL Optimization"],
+  },
+  {
+    category: "Data & Messaging",
+    items: ["PostgreSQL", "MySQL", "Redis", "Kafka", "RabbitMQ"],
+  },
+  {
+    category: "Frontend",
+    items: ["React", "Next.js", "TypeScript"],
+  },
+  {
+    category: "Platform",
+    items: ["Docker", "OpenShift/OKD", "GitLab CI/CD", "Keycloak", "Observability"],
+  },
+  {
+    category: "AI",
+    items: ["RAG", "AI-Assisted Development", "Context Engineering"],
   },
 ];
 
@@ -144,14 +201,13 @@ export const aiNative = [
 ];
 
 export const education = {
-  school: "Jember University",
-  degree: "Bachelor of Computer Science — Major in Information System",
-  location: "Jember, ID",
-  period: "2016 – Jan 2022",
+  school: "Universitas Jember",
+  degree: "B.Sc. in Computer Science (Information Systems)",
+  location: "Jember, Indonesia",
+  period: "Jan 2022",
   details: [
-    "Cumulative GPA: 3.58/4.0 · Bidikmisi Scholarship (2016–2020)",
-    "Programming mentor for junior-year students (2017, 2018, 2019)",
-    "Coursework: Algorithms and Data Structures; Object-Oriented Programming; Web Programming",
+    "GPA 3.58/4.00 · Bidikmisi Scholar (2016–2020)",
+    "Programming mentor / teaching assistant for junior students (2017–2019)",
   ],
 };
 
@@ -178,7 +234,7 @@ export const projects = [
     name: "ProfX",
     subtitle: "AI-Powered Job Screening Evaluator",
     description:
-      "An open-source backend service that automates candidate evaluation by analyzing uploaded CVs and project reports to determine job-fit criteria.",
+      "Open-source AI application for evaluating candidate fit against roles using resumes and supporting documents, incorporating retrieval-augmented generation (RAG).",
     url: "https://github.com/gaisuke/profx",
     stack: ["Go", "REST API", "RAG", "AI Integration", "OCR", "Vector DB"],
   },
