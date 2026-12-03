@@ -19,6 +19,9 @@ export default function Hero() {
                 <a href={`https://${profile.github}`} target="_blank" rel="noopener noreferrer" className="hover:text-zinc-900 transition-colors">
                     {profile.github}
                 </a>
+                <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer" download className="hover:text-zinc-900 transition-colors">
+                    Download Resume (PDF) ↗
+                </a>
             </div>
         </section>
     );
