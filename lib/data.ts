@@ -231,6 +231,14 @@ export const credentials = {
 
 export const projects = [
   {
+    name: "JobFit",
+    subtitle: "AI-Powered Job Matching Platform",
+    description:
+      "AI-powered job matching platform that reads your resume, searches live employer job boards (Greenhouse, Lever, Ashby, Jobicy, Remotive, Kalibrr), explains every fit score with transparent criteria (reasons and gaps), and supports assisted applying. Led backend and infrastructure architecture across the Go HTTP API, real-time SSE streaming, multi-model LLM fallback chain, caching, and security guardrails.",
+    url: "https://jobfit.works",
+    stack: ["Go", "REST API", "SSE Streaming", "PostgreSQL", "LLM Routing", "OCR", "Next.js", "TypeScript", "Tailwind CSS"],
+  },
+  {
     name: "ProfX",
     subtitle: "AI-Powered Job Screening Evaluator",
     description:
